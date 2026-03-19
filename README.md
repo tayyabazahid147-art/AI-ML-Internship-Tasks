@@ -1,4 +1,4 @@
-# Task 1: Exploring and Visualizing a Simple Dataset
+# Task 1: Exploring and Visualizing Simple (Iris) Dataset
 
 ##  Task Objective
 The objective of this task is to load, inspect, and visualize the Iris dataset to understand data trends, feature distributions, and relationships between variables. The goal is to identify patterns and potential outliers in the dataset.
